@@ -1,0 +1,19 @@
+# Google Cloud credentials
+secrets/
+
+# Environment variables
+.env
+
+# Airflow logs
+logs/
+
+# Raw Data
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
